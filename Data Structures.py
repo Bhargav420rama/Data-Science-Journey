@@ -15,6 +15,8 @@ List====================
 # A list can be created by enclosing values separated by commas in square brackets
 #Lists are mutable, which means the values in the list can be changed
 '''
+
+#list
 int_list = [1, 2, 3, 4, 5]
 print(int_list[:])  # output: [1, 2, 3, 4, 5]
 
